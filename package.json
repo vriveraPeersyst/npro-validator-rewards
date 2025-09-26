@@ -1,0 +1,48 @@
+{
+  "name": "npro-validator-rewards",
+  "version": "1.0.0",
+  "description": "NEAR validator rewards tracking for npro.poolv1.near",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write src/**/*.js",
+    "build-report": "node scripts/generateReport.js",
+    "verify": "node scripts/verifyAccounts.js",
+    "setup": "./setup.sh",
+    "collect-history": "node scripts/collectHistoricalRewards.js",
+    "show-balances": "node scripts/showBalances.js",
+    "track-staked": "node scripts/stakedBalanceTracker.js",
+    "track-archive": "node scripts/archiveRpcTracker.js"
+  },
+  "keywords": [
+    "near",
+    "validator",
+    "rewards",
+    "blockchain",
+    "tracking"
+  ],
+  "author": "NEAR Validator Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "big.js": "^6.2.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "moment": "^2.29.4",
+    "near-api-js": "^2.1.4",
+    "node-cron": "^3.0.2",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.45.0",
+    "jest": "^29.6.2",
+    "nodemon": "^3.0.1",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
